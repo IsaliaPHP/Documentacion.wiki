@@ -18,7 +18,7 @@ Tenía títulos en diferentes niveles, listas con viñetas, listas numeradas, p�
     </body>
 </html>
 ```
-Como puede apreciarse en el ejemplo anterior, existe un conjunto de elementos "raros" que están encerrados entre los símbolos de "menor que" y "mayor que". A cada uno de estos elementos se le conoce como **tag**. Ahora, los tags tienen elementos de inicio y elementos de fin. Así, como puede verse, se comienza definiendo <html> y se termina el documento con </html>
+Como puede apreciarse en el ejemplo anterior, existe un conjunto de elementos "raros" que están encerrados entre los símbolos de "menor que" y "mayor que". A cada uno de estos elementos se le conoce como **tag**. Ahora, los tags tienen elementos de inicio y elementos de fin. Así, como puede verse, se comienza definiendo "<html>" y se termina el documento con "</html>"
 
 Vale, ¡que algunas cosas ya vienen en inglés!
 
