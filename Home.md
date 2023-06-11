@@ -10,3 +10,11 @@ Una aplicación web requiere mínimos conocimientos sobre los siguientes tópico
 - Patrón de diseño MVC (Modelo Vista Controlador)
 
 En esta documentación cubriremos todos estos tópicos para que cualquiera sin conocimientos logre sacar partido de ella, ya sea para utilizar IsaliaPHP o cualquier otro framework.
+
+A continuación dejaré el índice de cada uno de los tópicos ya mencionados:
+* Lenguaje HTML
+* Lenguaje PHP
+* Bases de datos
+* SQL
+* Patrón de diseño Modelo Vista Controlador (MVC)
+
